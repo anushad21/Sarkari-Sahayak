@@ -1,0 +1,111 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "min_age": 18,
+    "benefit": "₹6,000 per year transferred directly to your bank account in 3 installments of ₹2,000 every 4 months.",
+    "eligibility": "Small and marginal farmers who own cultivable agricultural land. Excludes institutional landholders and income tax paying individuals.",
+    "documents_required": [
+      "Aadhaar card",
+      "Land ownership documents (Khasra/Khatauni)",
+      "Active bank account linked with Aadhaar"
+    ],
+    "official_url": "https://pmkisan.gov.in"
+  },
+  {
+    "id": "pm-jay",
+    "name": "Ayushman Bharat PM-JAY",
+    "min_age": 0,
+    "benefit": "Free cashless medical treatment up to ₹5 lakh per family per year for secondary and tertiary hospitalization.",
+    "eligibility": "Families identified in the SECC 2011 database, low-income unorganized workers, and all senior citizens aged 70 and above regardless of income.",
+    "documents_required": [
+      "Aadhaar card or Ration card",
+      "Proof of residence",
+      "Active mobile number"
+    ],
+    "official_url": "https://pmjay.gov.in"
+  },
+  {
+    "id": "atal-pension-yojana",
+    "name": "Atal Pension Yojana (APY)",
+    "min_age": 18,
+    "max_age": 40,
+    "benefit": "Guaranteed monthly pension between ₹1,000 and ₹5,000 after age 60, depending on your monthly contribution.",
+    "eligibility": "Any Indian citizen aged 18 to 40 years with a bank savings account. Income tax payers are not eligible.",
+    "documents_required": [
+      "Aadhaar card",
+      "Savings bank account with auto-debit consent",
+      "Mobile number"
+    ],
+    "official_url": "https://enps.nsdl.com/eNPS/ApySubForm.html"
+  },
+  {
+    "id": "pmjjby",
+    "name": "PM Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "min_age": 18,
+    "max_age": 50,
+    "benefit": "₹2 lakh life insurance coverage for death due to any reason at a very low cost of ₹436 per year.",
+    "eligibility": "Indian citizens aged 18 to 50 years who have a bank or post office savings account.",
+    "documents_required": [
+      "Aadhaar card",
+      "Bank savings account with auto-debit facility",
+      "Nominee details"
+    ],
+    "official_url": "https://jansuraksha.gov.in"
+  },
+  {
+    "id": "pmsby",
+    "name": "PM Suraksha Bima Yojana (PMSBY)",
+    "min_age": 18,
+    "max_age": 70,
+    "benefit": "Accidental death insurance of ₹2 lakh and disability insurance up to ₹1 lakh for only ₹20 per year.",
+    "eligibility": "Indian citizens aged 18 to 70 years having a bank or post office savings account.",
+    "documents_required": [
+      "Aadhaar card",
+      "Bank savings account with auto-debit facility",
+      "Nominee details"
+    ],
+    "official_url": "https://jansuraksha.gov.in"
+  },
+  {
+    "id": "pm-svanidhi",
+    "name": "PM SVANidhi",
+    "min_age": 18,
+    "benefit": "Collateral-free working capital loan of ₹10,000, progressing to ₹20,000 and ₹50,000 with 7% interest subsidy on timely repayment.",
+    "eligibility": "Street vendors, hawkers, thelawalas, and small roadside sellers operating in urban and peri-urban areas.",
+    "documents_required": [
+      "Aadhaar card",
+      "Vending Certificate or ID card issued by Urban Local Body (ULB) / Letter of Recommendation",
+      "Bank account details"
+    ],
+    "official_url": "https://pmsvanidhi.mohua.gov.in"
+  },
+  {
+    "id": "e-shram",
+    "name": "e-Shram Card Registration",
+    "min_age": 16,
+    "max_age": 59,
+    "benefit": "National database card (UAN) giving access to government social security schemes, accident insurance, and direct assistance during distress.",
+    "eligibility": "Unorganized workers, gig workers, delivery drivers, agricultural labourers, and construction workers aged 16 to 59 years who are not members of EPFO/ESIC.",
+    "documents_required": [
+      "Aadhaar card",
+      "Aadhaar-linked active mobile number",
+      "Bank account details"
+    ],
+    "official_url": "https://eshram.gov.in"
+  },
+  {
+    "id": "pm-sym",
+    "name": "PM Shram Yogi Maandhan (PM-SYM)",
+    "min_age": 18,
+    "max_age": 40,
+    "benefit": "Guaranteed minimum pension of ₹3,000 per month after reaching 60 years of age with equal 50% contribution from the Central Government.",
+    "eligibility": "Unorganized workers aged 18 to 40 years earning ₹15,000 or less per month, not covered under EPFO, ESIC, or NPS, and not paying income tax.",
+    "documents_required": [
+      "Aadhaar card",
+      "Savings bank account / Jan Dhan account passbook",
+      "Active mobile number"
+    ],
+    "official_url": "https://maandhan.in"
+  }
+]
